@@ -10,6 +10,8 @@ Use a device that supports Apple Intelligence and run iOS or iPadOS 26 or later.
 
 ## Contact and feedback
 
+Email [support@lucidtelos.com](mailto:support@lucidtelos.com) for private support or privacy questions.
+
 [Open a support request](https://github.com/YeGL18/mata-translate-support/issues/new) to report a problem, give feedback, or ask a privacy question. Include your device model, OS version, and the model status in Settings. Issues are public. Leave out original translations, recordings, personal information, and screenshots that contain them.
 
 [Privacy Policy](PRIVACY.md)

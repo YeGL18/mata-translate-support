@@ -20,4 +20,4 @@ You can delete individual entries in **History** or use **Clear History** to del
 
 ## Support
 
-For privacy questions or app feedback, [contact the developer through GitHub](https://github.com/YeGL18/mata-translate-support/issues/new). Support issues are public, so avoid including private translations, recordings or personal information. GitHub handles this website and support requests under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+For a private support or privacy question, email the studio at [support@lucidtelos.com](mailto:support@lucidtelos.com). The studio uses the information you send to respond to your request. For public app feedback, [contact the developer through GitHub](https://github.com/YeGL18/mata-translate-support/issues/new). Support issues are public, so avoid including private translations, recordings or personal information. GitHub handles this website and support requests under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
